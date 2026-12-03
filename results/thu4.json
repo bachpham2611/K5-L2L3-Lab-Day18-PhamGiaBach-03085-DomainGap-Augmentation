@@ -1,0 +1,81 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu2, chỉ bật mosaic (augmentation nâng cao) để xem ghép ảnh có giúp phát hiện vật nhỏ không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 333,
+  "labels": "b78f67549b6b",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 12,
+        "fp": 10,
+        "ap50": 44.9,
+        "recall": 44.4,
+        "precision": 54.5
+      },
+      "car": {
+        "support": 103,
+        "tp": 65,
+        "fp": 22,
+        "ap50": 67.2,
+        "recall": 63.1,
+        "precision": 74.7
+      },
+      "all": {
+        "support": 130,
+        "tp": 77,
+        "fp": 32,
+        "ap50": 56.0,
+        "recall": 59.2,
+        "precision": 70.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

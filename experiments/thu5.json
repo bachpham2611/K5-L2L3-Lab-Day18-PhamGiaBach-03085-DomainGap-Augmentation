@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu2, đổi phong cách ảnh synthetic bằng histogram mượn màu ảnh thật để thu hẹp domain gap.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "hist"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

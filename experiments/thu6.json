@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp fliplr 0.5 và mosaic 1.0 trên nền thu2, vì từng thay đổi riêng đều tăng AP50 thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 1.0},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
